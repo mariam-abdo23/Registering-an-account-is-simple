@@ -1,0 +1,182 @@
+nav{
+    position: fixed;
+    top: 0;
+    width: 90%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px 0 25px;
+    background-color: #fff;
+     box-shadow: 0 10px 10px rgba(15, 62, 204, 0.1);
+    z-index: 10;
+    margin-top: 20px;
+    border-radius: 30px;
+}
+
+.burger-nav{
+    font-size: 23px;
+    color: #0a5f98;
+    cursor: pointer;
+    text-shadow: 0 0 px #0a5f98;
+}
+.signup-button button{
+    background: #7F7FD5;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: #fff;
+     font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+
+    
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+background: #2193b0;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #6dd5ed, #2193b0);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #6dd5ed, #2193b0); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+} 
+
+/* الكارد */
+.login-card {
+    background: #eee6e6;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+    width: 350px;
+    text-align: center;
+}
+
+/* العنوان */
+.login-card h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 27px;
+    position: relative;
+    display: inline-block;
+    text-shadow: 2px 3px 5px #2980b9;
+}
+
+/* الخط المتوهج تحت العنوان */
+.login-card h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -8px;
+    transform: translateX(-50%);
+    width: 40%;
+    height: 3px;
+    background: #3498db;
+    box-shadow: 0 0 8px #3498db;
+    border-radius: 2px;
+}
+
+/* الحقول */
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.login-card input:focus {
+    border-color: #2980b9;
+    outline: none;
+    box-shadow: 0 0 8px rgba(41,128,185,0.5);
+}
+
+
+/* الزر */
+.login-card button {
+    width: 100%;
+    margin-left: 10px;   
+    padding: 12px;
+    background: #425C70;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+    box-shadow: 0px 0px 15px #2980b9;
+}
+
+
+.login-card button:hover {
+    background: #2980b9;
+}
+
+
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    gap: 15px;
+    cursor: pointer;
+}
+.icon p {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: #fff; */
+    box-shadow: 0 4px 10px rgba(36, 84, 215, 0.482);
+    transition: transform 0.2s ease;
+}
+
+.icon p:hover {
+    transform: scale(1.1);
+}
+
+
+.color-face { background: #1877f2; color: #fff; }
+.color-google { background: #db4437; color: #fff; }
+.color-git { background: #333; color: #fff; }
+
+
+.login{
+    color: rgb(55, 55, 55);
+}
+
+.login a{
+    color: rgb(45, 20, 147);
+    text-decoration: none;
+
+}
+
+.login-card {
+    animation: fadeUp 0.9s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
